@@ -1,0 +1,21 @@
+import random
+
+def generate_random_numbers():
+    for _ in range(10):
+        num = random.randint(1, 100)
+        print(num)
+
+def generate_random_string():
+    characters = 'abcdefghijklmnopqrstuvwxyz'
+    string = ''.join(random.choice(characters) for _ in range(20))
+    print(string)
+
+def calculate_average(numbers):
+    total = sum(numbers)
+    average = total / len(numbers)
+    print("Average:", average)
+
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+generate_random_numbers()
+generate_random_string()
+calculate_average(random_numbers)
